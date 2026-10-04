@@ -1,6 +1,6 @@
 # AppliedE 分支版（illagerCPR fork）
 
-[[Home|简介]] · [[Changelog|版本变更]] · [[Configuration|配置说明]] · [[Compat-Notes|兼容性与机制笔记]]
+[简介](Home) · [版本变更](Changelog) · [配置说明](Configuration) · [兼容性与机制笔记](Compat-Notes)
 
 ## 这是什么
 
@@ -26,18 +26,18 @@ AppliedE 的作用是把 ProjectE 的 **EMC** 接入 AE2 的 ME 网络：EMC 成
 | [1.0.9-NA](https://github.com/illagerCPR/AppliedE/releases/tag/1.0.9-NA) | **最新** | 新增 `transmutationBatchSize` 配置项，可调 EMC 转置合成吞吐 |
 | [1.0.8-beta-fix1](https://github.com/illagerCPR/AppliedE/releases/tag/1.0.8-beta-fix1) | 存档 | 修复层级样板 `NullPointerException` 崩溃 |
 
-详见 [[Changelog|版本变更]]。
+详见 [版本变更](Changelog)。
 
 ## 快速开始
 
 1. 从 [Releases](https://github.com/illagerCPR/AppliedE/releases) 下载 jar 放入 `mods/`
 2. 同时安装 AE2 与 ProjectE
 3. 游戏内制作 **ME 转置换模块**（EMC Module）接入 ME 网络，即可上报 EMC 并解锁转置换合成
-4. 需要调吞吐时看 [[Configuration|配置说明]]；与 NeoECO AE / Data Energistics 同装时强烈建议读 [[Compat-Notes|兼容性与机制笔记]]
+4. 需要调吞吐时看 [配置说明](Configuration)；与 NeoECO AE / Data Energistics 同装时强烈建议读 [兼容性与机制笔记](Compat-Notes)
 
 ## 与上游的差异
 
-所有改动均列于 [[Changelog|版本变更]]，核心两类：
+所有改动均列于 [版本变更](Changelog)，核心两类：
 
 - **崩溃修复**：层级样板在合成 CPU tick 中触发 `NullPointerException`（上游未修）
 - **吞吐配置**：`transmutationBatchSize` 允许调高单次转置合成操作的产出量，突破合成调度器每 tick 操作次数上限带来的吞吐瓶颈

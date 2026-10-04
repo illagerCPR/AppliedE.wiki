@@ -27,7 +27,7 @@
 
 | 环境 | 每 tick 派发次数 | 建议 |
 | --- | --- | --- |
-| 装有 NeoECO AE | 64（普通回退路径，每 CPU，硬上限，见 [[Compat-Notes|兼容性笔记]]） | `transmutationBatchSize` 是**唯一有效的吞吐调节手段** |
+| 装有 NeoECO AE | 64（普通回退路径，每 CPU，硬上限，见 [兼容性笔记](Compat-Notes)） | `transmutationBatchSize` 是**唯一有效的吞吐调节手段** |
 | 装有 Data Energistics（三位一体核心） | 以批次粒度执行（实测每批 1 操作） | 同样有效，实测同步受益 |
 | 仅原版 AE2 | (并行处理单元数 + 1) / 4 | 也可直接增加并行处理单元 |
 

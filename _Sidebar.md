@@ -1,9 +1,9 @@
 **AppliedE 分支版**
 
-- [[Home|简介]]
-- [[Changelog|版本变更]]
-- [[Configuration|配置说明]]
-- [[Compat-Notes|兼容性与机制笔记]]
+- [简介](Home)
+- [版本变更](Changelog)
+- [配置说明](Configuration)
+- [兼容性与机制笔记](Compat-Notes)
 
 **相关链接**
 
